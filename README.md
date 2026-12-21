@@ -20,3 +20,4 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Logo oficial](assets/p33v3s-logo.png) — esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital.
 - [Avatar estático](assets/p33v3s-avatar.png) — imagem do avatar com fundo preto.
 - [Avatar animado](assets/p33v3s-avatar.gif) — animação do avatar com fundo preto.
+- [Animação trabalhando](assets/p33v3s-animacao-trabalhando.gif) — animação exibida quando o P33V3S está trabalhando/conversando, com fundo preto.
