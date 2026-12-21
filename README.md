@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/p33v3s-logo.png" alt="Logo oficial do P33V3S" width="320">
+</p>
+
 # P33V3S 👑
 
 **P33V3S** (pronuncia-se “Peeves”) é um professor, mentor e co-piloto de conhecimento.
