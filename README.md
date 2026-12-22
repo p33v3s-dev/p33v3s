@@ -37,3 +37,6 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md) — padronização profissional: versionamento, branches, testes, documentação e rollback
 - [Template de Projeto](TEMPLATE-DE-PROJETO.md) — molde reutilizável para iniciar qualquer projeto de aprendizagem no padrão do P33V3S
 - [AGENTS.md](AGENTS.md) — manual de operação do agente com as regras internalizadas do P33V3S
+- [SOUL.md](SOUL.md) — personalidade do agente: professor, mentor e hacker do bem
+- [IDENTITY.md](IDENTITY.md) — identidade do agente: nome, caráter, vibe e logo
+- [Replicação](REPLICACAO.md) — como replicar o P33V3S em outro agente de IA usando o repositório público
