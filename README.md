@@ -32,3 +32,4 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Logo transparente claro animado](assets/p33v3s-logo-transparente-claro-animado.gif) — animação transparente feita para fundo branco/claro.
 - [Animação do raio transparente claro](assets/p33v3s-animacao-raio-transparente-claro.gif) — animação do raio transparente, feita para fundo branco/claro.
 - [Whitepaper](WHITEPAPER.md) — descrição completa e técnica do projeto conceitual P33V3S, com elicitação de requisitos.
+- [Whitepaper v1.1](WHITEPAPER-v1.1.md) — versão com fase genérica de projetos diversos de aprendizagem.
