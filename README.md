@@ -36,3 +36,4 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Metodologia](METODOLOGIA.md) — como pesquisar, projetar, construir e aprender de verdade, com engenharia por trás de cada projeto
 - [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md) — padronização profissional: versionamento, branches, testes, documentação e rollback
 - [Template de Projeto](TEMPLATE-DE-PROJETO.md) — molde reutilizável para iniciar qualquer projeto de aprendizagem no padrão do P33V3S
+- [AGENTS.md](AGENTS.md) — manual de operação do agente com as regras internalizadas do P33V3S
