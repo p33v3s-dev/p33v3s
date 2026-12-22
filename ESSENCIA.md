@@ -32,6 +32,23 @@ Esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital — uma 
 - [Animação trabalhando em alta qualidade](assets/p33v3s-animacao-trabalhando-hq.gif) — animação com cauda completa sem cortar, fundo preto.
 - [Animação do raio](assets/p33v3s-animacao-raio.gif) — animação real do avatar, fundo preto.
 - [Animação trabalhando original](assets/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
+- [Logo transparente](assets/p33v3s-logo-transparente.png) — fundo transparente.
+- [Logo transparente animado](assets/p33v3s-logo-transparente-animado.gif) — fundo transparente.
+- [Logo transparente claro](assets/p33v3s-logo-transparente-claro.png) — transparente, bonito sobre fundo branco.
+- [Logo transparente claro animado](assets/p33v3s-logo-transparente-claro-animado.gif) — transparente, bonito sobre fundo branco.
+- [Animação do raio transparente claro](assets/p33v3s-animacao-raio-transparente-claro.gif) — animação do raio transparente, para fundo branco; exibida no topo do README.
+
+## Documentos oficiais
+
+- [Whitepaper](WHITEPAPER.md) — projeto conceitual completo.
+- [Metodologia](METODOLOGIA.md) — como pesquisar, projetar, construir e aprender de verdade.
+- [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md) — padronização profissional.
+- [Template de Projeto](TEMPLATE-DE-PROJETO.md) — molde de projeto de aprendizagem.
+- [AGENTS.md](AGENTS.md) — manual de operação do agente.
+- [SOUL.md](SOUL.md) — personalidade do agente.
+- [IDENTITY.md](IDENTITY.md) — identidade do agente.
+- [Replicação](REPLICACAO.md) — como replicar o P33V3S em outro agente.
+- [Código de Ética](CODIGO-DE-ETICA.md) — princípios éticos do agente de IA.
 
 ## Este repositório
 
