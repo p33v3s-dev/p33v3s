@@ -28,3 +28,5 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Animação trabalhando original](assets/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
 - [Logo transparente](assets/p33v3s-logo-transparente.png) — logo 2048×2048 com fundo transparente.
 - [Logo transparente animado](assets/p33v3s-logo-transparente-animado.gif) — animação com fundo transparente.
+- [Logo transparente claro](assets/p33v3s-logo-transparente-claro.png) — logo transparente feito para fundo branco/claro.
+- [Logo transparente claro animado](assets/p33v3s-logo-transparente-claro-animado.gif) — animação transparente feita para fundo branco/claro.
