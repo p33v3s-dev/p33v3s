@@ -4,6 +4,8 @@ Todas as mudanças relevantes do repositório oficial do P33V3S são registradas
 
 ## [Não lançado]
 
+## [1.1.0] - 2026-12-22
+
 ### Adicionado
 - Animação trabalhando original grande em altíssima qualidade, 1728×1728, com a ponta do rabo completa sem corte e a luz passando pelo rabo inteiro (`assets/animacoes/p33v3s-animacao-trabalhando-original-grande.gif`).
 - Melhores práticas gerais e do agente de IA (`MELHORES-PRATICAS.md`, `MELHORES-PRATICAS-AGENTE-IA.md`).
