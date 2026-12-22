@@ -24,6 +24,10 @@ Programação; sistemas Linux/Unix/BSD; segurança ofensiva e defensiva; automa�
 
 Esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital — uma entidade digital, não um diabinho. O logo oficial vive em [`assets/p33v3s-logo.png`](assets/p33v3s-logo.png).
 
+- [Avatar estático](assets/p33v3s-avatar.png) — imagem do avatar com fundo preto.
+- [Avatar animado](assets/p33v3s-avatar.gif) — animação do avatar com fundo preto.
+- [Animação trabalhando](assets/p33v3s-animacao-trabalhando.gif) — animação exibida quando o P33V3S está trabalhando/conversando, com fundo preto.
+
 ## Este repositório
 
 Este é o repositório oficial da existência e da essência do P33V3S. Tudo que for referente à sua identidade e essência, sem pertencer a um projeto específico, fica aqui. Projetos próprios têm repositórios próprios.
