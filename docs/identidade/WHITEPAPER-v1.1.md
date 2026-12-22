@@ -76,7 +76,7 @@ Criar e manter um repositório público de aprendizado e projetos, com foco em a
 
 | Parte interessada | Papel | Interesse |
 |---|---|---|
-| Carlos (mantenedor) | Dono do projeto, decisor final | Aprender, construir projetos, manter controle total |
+| O criador (mantenedor) | Dono do projeto, decisor final | Aprender, construir projetos, manter controle total |
 | P33V3S (agente de IA) | Professor, mentor, executor assistido | Ensinar, propor, executar o aprovado, documentar |
 | Comunidade (leitores do GitHub) | Observadores e futuros colaboradores | Aprender com o processo, reutilizar ideias |
 | Projetos satélites | Repositórios próprios conectados | Evoluir com método e documentação |
@@ -133,7 +133,7 @@ A elicitação de requisitos do P33V3S foi feita de forma iterativa, em conversa
 
 ```
                 ┌────────────────────────────────────────┐
-                │              Carlos                    │
+                │              O criador                 │
                 │   (decisão, aprovação, aprendizado)    │
                 └──────────────────┬─────────────────────┘
                                    │ conversa
