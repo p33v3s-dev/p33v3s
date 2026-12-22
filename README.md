@@ -25,3 +25,4 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Avatar estático em alta qualidade](assets/p33v3s-avatar-hq.png) — avatar com fundo preto.
 - [Animação trabalhando em alta qualidade](assets/p33v3s-animacao-trabalhando-hq.gif) — animação com cauda completa sem cortar, fundo preto.
 - [Animação do raio](assets/p33v3s-animacao-raio.gif) — animação real do avatar, fundo preto.
+- [Animação trabalhando original](assets/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
