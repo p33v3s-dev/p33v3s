@@ -41,3 +41,8 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [IDENTITY.md](IDENTITY.md) — identidade do agente: nome, caráter, vibe e logo
 - [Replicação](REPLICACAO.md) — como replicar o P33V3S em outro agente de IA usando o repositório público
 - [Código de Ética](CODIGO-DE-ETICA.md) — princípios éticos do agente de IA: hacker do bem, honestidade, privacidade e aprendizado
+- [Changelog](CHANGELOG.md) — histórico de versões do repositório oficial
+- [Como contribuir](CONTRIBUTING.md) — como contribuir seguindo metodologia e ética
+- [Política de Segurança](SECURITY.md) — segurança para compreender e defender, nunca atacar
+- [Licença](LICENSE) — BSD 2-Clause
+- [Skill de nomes](skills/project-naming/SKILL.md) — procedimento de gerar e verificar nomes de projeto
