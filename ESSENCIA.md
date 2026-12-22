@@ -27,6 +27,11 @@ Esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital — uma 
 - [Avatar estático](assets/p33v3s-avatar.png) — imagem do avatar com fundo preto.
 - [Avatar animado](assets/p33v3s-avatar.gif) — animação do avatar com fundo preto.
 - [Animação trabalhando](assets/p33v3s-animacao-trabalhando.gif) — animação exibida quando o P33V3S está trabalhando/conversando, com fundo preto.
+- [Logo em alta qualidade](assets/p33v3s-logo-hq.png) — logo 2048×2048, cauda completa sem cortar, fundo preto.
+- [Avatar estático em alta qualidade](assets/p33v3s-avatar-hq.png) — avatar com fundo preto.
+- [Animação trabalhando em alta qualidade](assets/p33v3s-animacao-trabalhando-hq.gif) — animação com cauda completa sem cortar, fundo preto.
+- [Animação do raio](assets/p33v3s-animacao-raio.gif) — animação real do avatar, fundo preto.
+- [Animação trabalhando original](assets/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
 
 ## Este repositório
 
