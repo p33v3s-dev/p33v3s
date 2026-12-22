@@ -5,12 +5,20 @@ Todas as mudanças relevantes do repositório oficial do P33V3S são registradas
 ## [Não lançado]
 
 ### Adicionado
+- Animação trabalhando original grande em altíssima qualidade, 1728×1728, com a ponta do rabo completa sem corte e a luz passando pelo rabo inteiro (`assets/animacoes/p33v3s-animacao-trabalhando-original-grande.gif`).
+- Melhores práticas gerais e do agente de IA (`MELHORES-PRATICAS.md`, `MELHORES-PRATICAS-AGENTE-IA.md`).
+- Política de privacidade, isenção de responsabilidade e privacidade e segurança do agente de IA (`PRIVACIDADE.md`, `ISENCAO-DE-RESPONSABILIDADE.md`, `PRIVACIDADE-E-SEGURANCA-AGENTE-IA.md`).
+- Licença BSD 2-Clause, guia de contribuição, política de segurança e skill de nomes de projeto (`LICENSE`, `CONTRIBUTING.md`, `SECURITY.md`, `skills/project-naming/SKILL.md`).
 - Código de ética do agente de IA (`CODIGO-DE-ETICA.md`).
 - Manual de operação, personalidade, identidade e guia de replicação (`AGENTS.md`, `SOUL.md`, `IDENTITY.md`, `REPLICACAO.md`).
 - Template de projeto (`TEMPLATE-DE-PROJETO.md`).
 - Metodologia e padrão de engenharia (`METODOLOGIA.md`, `PADRAO-DE-ENGENHARIA.md`).
 - Whitepaper do projeto conceitual (`WHITEPAPER.md`, `WHITEPAPER-v1.1.md`).
 - Artes transparentes e animação do raio transparente claro em `assets/`.
+
+### Alterado
+- Repositório reorganizado em pastas, com a raiz limpa (só `README.md`, `LICENSE` e `AGENTS.md`) e documentos e artes agrupados por categoria, sem perder nenhum arquivo.
+- Seção “Documentação e identidade” do README reorganizada por categorias.
 
 ## [1.0.0] - 2026-12-21
 

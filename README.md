@@ -36,7 +36,7 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Animação trabalhando em alta qualidade](assets/animacoes/p33v3s-animacao-trabalhando-hq.gif) — animação com cauda completa sem cortar, fundo preto.
 - [Animação do raio](assets/animacoes/p33v3s-animacao-raio.gif) — animação real do avatar, fundo preto.
 - [Animação trabalhando original](assets/animacoes/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
-- [Animação trabalhando original grande](assets/animacoes/p33v3s-animacao-trabalhando-original-grande.gif) — a animação original em tamanho grande, com margem para a cauda não cortar, fundo preto.
+- [Animação trabalhando original grande](assets/animacoes/p33v3s-animacao-trabalhando-original-grande.gif) — animação original em altíssima qualidade, 1728×1728, ponta do rabo completa sem corte e luz passando pelo rabo inteiro, fundo preto.
 
 ### 🫧 Artes transparentes
 

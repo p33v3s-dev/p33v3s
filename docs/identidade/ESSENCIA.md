@@ -32,6 +32,7 @@ Esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital — uma 
 - [Animação trabalhando em alta qualidade](../../assets/animacoes/p33v3s-animacao-trabalhando-hq.gif) — animação com cauda completa sem cortar, fundo preto.
 - [Animação do raio](../../assets/animacoes/p33v3s-animacao-raio.gif) — animação real do avatar, fundo preto.
 - [Animação trabalhando original](../../assets/animacoes/p33v3s-animacao-trabalhando-original.gif) — animação original preservada, fundo preto.
+- [Animação trabalhando original grande](../../assets/animacoes/p33v3s-animacao-trabalhando-original-grande.gif) — animação original em altíssima qualidade, 1728×1728, ponta do rabo completa sem corte e luz passando pelo rabo inteiro, fundo preto.
 - [Logo transparente](../../assets/transparente/p33v3s-logo-transparente.png) — fundo transparente.
 - [Logo transparente animado](../../assets/transparente/p33v3s-logo-transparente-animado.gif) — fundo transparente.
 - [Logo transparente claro](../../assets/transparente/p33v3s-logo-transparente-claro.png) — transparente, bonito sobre fundo branco.
@@ -49,6 +50,11 @@ Esfera preta sem chifres, olhos inclinados em roxo neon e cauda orbital — uma 
 - [IDENTITY.md](../agente/IDENTITY.md) — identidade do agente.
 - [Replicação](../agente/REPLICACAO.md) — como replicar o P33V3S em outro agente.
 - [Código de Ética](../governanca/CODIGO-DE-ETICA.md) — princípios éticos do agente de IA.
+- [Melhores Práticas](../governanca/MELHORES-PRATICAS.md) — COBIT, Scrum, Kanban, XP, ITIL, arquitetura, segurança e qualidade aplicados aos projetos.
+- [Melhores Práticas do Agente de IA](../agente/MELHORES-PRATICAS-AGENTE-IA.md) — governança de IA, humano no circuito, segurança e avaliação.
+- [Política de Privacidade](../politicas/PRIVACIDADE.md) — como tratamos dados pessoais, conforme a LGPD.
+- [Isenção de Responsabilidade](../politicas/ISENCAO-DE-RESPONSABILIDADE.md) — natureza educacional, sem garantias, uso por conta e risco.
+- [Privacidade e Segurança do Agente de IA](../agente/PRIVACIDADE-E-SEGURANCA-AGENTE-IA.md) — o que o agente nunca divulga: dados sensíveis, memórias e conversas privadas.
 
 ## Este repositório
 
