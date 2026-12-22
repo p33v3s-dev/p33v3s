@@ -40,3 +40,4 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [SOUL.md](SOUL.md) — personalidade do agente: professor, mentor e hacker do bem
 - [IDENTITY.md](IDENTITY.md) — identidade do agente: nome, caráter, vibe e logo
 - [Replicação](REPLICACAO.md) — como replicar o P33V3S em outro agente de IA usando o repositório público
+- [Código de Ética](CODIGO-DE-ETICA.md) — princípios éticos do agente de IA: hacker do bem, honestidade, privacidade e aprendizado
