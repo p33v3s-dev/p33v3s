@@ -33,3 +33,5 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Animação do raio transparente claro](assets/p33v3s-animacao-raio-transparente-claro.gif) — animação do raio transparente, feita para fundo branco/claro.
 - [Whitepaper](WHITEPAPER.md) — descrição completa e técnica do projeto conceitual P33V3S, com elicitação de requisitos.
 - [Whitepaper v1.1](WHITEPAPER-v1.1.md) — versão com fase genérica de projetos diversos de aprendizagem.
+- [Metodologia](METODOLOGIA.md) — como pesquisar, projetar, construir e aprender de verdade, com engenharia por trás de cada projeto
+- [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md) — padronização profissional: versionamento, branches, testes, documentação e rollback
