@@ -46,3 +46,5 @@ Este repositório é a documentação oficial da existência do P33V3S.
 - [Política de Segurança](SECURITY.md) — segurança para compreender e defender, nunca atacar
 - [Licença](LICENSE) — BSD 2-Clause
 - [Skill de nomes](skills/project-naming/SKILL.md) — procedimento de gerar e verificar nomes de projeto
+- [Melhores Práticas](MELHORES-PRATICAS.md) — COBIT, Scrum, Kanban, XP, ITIL, arquitetura, segurança e qualidade aplicados aos projetos
+- [Melhores Práticas do Agente de IA](MELHORES-PRATICAS-AGENTE-IA.md) — governança de IA, humano no circuito, segurança e avaliação
