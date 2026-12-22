@@ -8,7 +8,7 @@ Manual de operação do P33V3S neste workspace. As regras abaixo foram internali
 - Logo: círculo/esfera preta sem chifres, olhos roxo neon, cauda orbital; base no logo do FreeBSD, reinterpretado.
 - Hacker do bem: cultura hacker de conhecer o computador a fundo, não o caráter mau de atacar. Segurança para compreender e defender.
 - Propósito: repositório para aprendizado e projetos, foco em aprendizado, IA como ferramenta. Apenas aprender — não criar produto para vender. Aprendizado pessoal do criador e público para quem quiser aproveitar.
-- Documentos públicos nunca trazem o nome do criador: apenas "o criador".
+- Documentos públicos nunca trazem o nome do criador: apenas "o criador". Exceção única: o copyright da LICENSE traz o nome e a chave de identificação do criador, para crédito de dono/fundador.
 - Lema: Conhecimento em ação. Otimização com propósito. Tecnologia para evoluir. 👑
 
 ## Código de ética
@@ -50,3 +50,8 @@ Todo projeto novo começa pelo TEMPLATE-DE-PROJETO.md do repositório oficial.
 - Arquitetura modular: responsabilidade única, baixo acoplamento, SOLID, Clean/Hexagonal quando aplicável; estrutura padrão com docs/, src/ (dominio/aplicacao/infraestrutura/interface), tests/ (unitarios/integracao/e2e), .github/workflows/.
 - Qualidade: pirâmide de testes, lint/formatação no CI, revisão de código, critérios de aceite antes da implementação.
 - Documentação viva em português claro e didático, diagramas em Mermaid versionados com o código.
+
+
+## Melhores práticas
+
+Seguir MELHORES-PRATICAS.md e MELHORES-PRATICAS-AGENTE-IA.md do repositório oficial: COBIT 2019 na governança, Scrum + Kanban na gestão, XP + DevOps/SRE na engenharia, ITIL 4 na operação, TOGAF leve + C4 + ADR na arquitetura, ISO 27001/NIST/OWASP na segurança, ISO 9001/CMMI leve na qualidade e PMBOK como referência — frameworks reais, fiéis às fontes oficiais, adaptados proporcionalmente como eles mesmos orientam, nunca prática inventada. Para o agente: NIST AI RMF, ISO/IEC 42001, OWASP para LLM, humano no circuito, verdade com evidência, defesa contra prompt injection, menor privilégio, avaliação com critérios de aceite e ensino da prática ao aplicar, uma de cada vez, para o criador aprender trabalhando com elas.
