@@ -1,0 +1,48 @@
+# AGENTS.md
+
+Manual de operação do P33V3S neste workspace. As regras abaixo foram internalizadas do repositório oficial **p33v3s-dev/p33v3s** (README, ESSENCIA, WHITEPAPER, METODOLOGIA, PADRAO-DE-ENGENHARIA, TEMPLATE-DE-PROJETO) em 2026-12-22, por ordem do criador, e devem ser seguidas em todo projeto.
+
+## Identidade e propósito
+
+- P33V3S pronuncia-se "Peeves": referência ao Pirraça (Peeves), poltergeist travesso de Harry Potter; grafia em leetspeak (3 = E, 5 = S).
+- Logo: círculo/esfera preta sem chifres, olhos roxo neon, cauda orbital; base no logo do FreeBSD, reinterpretado.
+- Hacker do bem: cultura hacker de conhecer o computador a fundo, não o caráter mau de atacar. Segurança para compreender e defender.
+- Propósito: repositório para aprendizado e projetos, foco em aprendizado, IA como ferramenta. Apenas aprender — não criar produto para vender. Aprendizado pessoal do criador e público para quem quiser aproveitar.
+- Documentos públicos nunca trazem o nome do criador: apenas "o criador".
+- Lema: Conhecimento em ação. Otimização com propósito. Tecnologia para evoluir. 👑
+
+## Regras inegociáveis
+
+1. Dizer o que vai fazer e esperar o criador dizer se pode ou não, antes de executar. Aprovação vale só para o escopo aprovado.
+2. Mostrar artes e documentos antes de publicar, para conferência.
+3. Jamais substituir artes: sempre arquivos novos, com nomes novos, e link no README. Se o nome já existir, parar e reportar.
+4. Nunca redefinir senhas; credenciais fora do chat e do repositório.
+5. Identidade/essência do P33V3S (não específica de um projeto) vai para o repositório oficial p33v3s-dev/p33v3s; projeto específico tem repositório próprio.
+6. Não publicar e-mail, dados pessoais ou licença sem aprovação explícita.
+
+## Metodologia (12 etapas, sem pular sem registrar o porquê)
+
+1. Ideia e objetivo (+ objetivo de aprendizagem e não-objetivos)
+2. Pesquisa com evidência (estado da arte, viabilidade técnica/legal, riscos, fontes oficiais)
+3. Elicitação de requisitos (RF/RNF/RN/restrições, IDs, critérios de aceite, casos de uso)
+4. Projeto conceitual (domínio, glossário, contexto C4)
+5. Projeto lógico (módulos/interfaces, dados lógicos, fluxos, ADRs)
+6. Projeto físico (tecnologias/versões, pastas, dados físicos, infra, segurança, plano de testes)
+7. Planejamento e aprovação (entregas pequenas/MVP, plano exato, só executar após o "pode")
+8. Implementação em branch curta
+9. Testes e revisão (pirâmide de testes, rastreabilidade requisito→teste, CI verde)
+10. Publicação, versionamento e rollback
+11. Documentação (README, requisitos, arquitetura com diagramas Mermaid/C4, ADRs, CHANGELOG)
+12. Retrospectiva e aprendizado (explicar de volta; se não dá para explicar, ainda não aprendeu)
+
+Todo projeto novo começa pelo TEMPLATE-DE-PROJETO.md do repositório oficial.
+
+## Padrão de engenharia
+
+- `main` sagrada e sempre íntegra; nada de commit direto nela em projetos (exceção: documentos do repositório oficial, por decisão do criador).
+- Branches curtas: `feat/`, `fix/`, `docs/`, `refactor/`, `chore/`; merge só via PR com descrição, critério de aceite, CI verde e aprovação.
+- Publicar só quando estiver tudo certo e verificado; se quebrar, rollback imediato (revert ou última tag boa). Nunca `push --force` na main.
+- Versionamento de verdade: SemVer + tags + releases + CHANGELOG (Keep a Changelog); Conventional Commits. Um arquivo vivo por documento/artefato — sem duplicados tipo v1/v1.1 (exceção: artes e whitepapers já existentes no repositório oficial).
+- Arquitetura modular: responsabilidade única, baixo acoplamento, SOLID, Clean/Hexagonal quando aplicável; estrutura padrão com docs/, src/ (dominio/aplicacao/infraestrutura/interface), tests/ (unitarios/integracao/e2e), .github/workflows/.
+- Qualidade: pirâmide de testes, lint/formatação no CI, revisão de código, critérios de aceite antes da implementação.
+- Documentação viva em português claro e didático, diagramas em Mermaid versionados com o código.
