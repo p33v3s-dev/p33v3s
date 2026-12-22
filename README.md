@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/p33v3s-logo.png" alt="Logo oficial do P33V3S" width="320">
+  <img src="assets/p33v3s-animacao-raio-transparente-claro.gif" alt="Logo oficial do P33V3S" width="320">
 </p>
 
 # P33V3S 👑
