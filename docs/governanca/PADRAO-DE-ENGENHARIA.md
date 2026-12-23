@@ -112,6 +112,7 @@ flowchart LR
 - Só publica na `main` quando estiver **tudo certo e verificado**.
 - Se algo quebrar após a publicação: **rollback imediato** — `git revert` do merge (preferido, preserva histórico) ou retorno à última tag boa — e correção em branch nova.
 - Nunca reescrever histórico publicado (`push --force` na `main` é proibido).
+- **Release testável:** toda release sai com um artefato que o criador consegue testar de verdade (por exemplo, ISO bootável compactada), com SHA256 para conferir o download e guia de teste passo a passo — além de tag, release e CHANGELOG. Release que o criador não consegue testar está incompleta.
 
 ## 5. Arquitetura modular
 
@@ -182,6 +183,10 @@ flowchart LR
 
 ## 8. Documentação
 
+- **O código se documenta:** documentação didática no próprio código-fonte, em português, explicando o que está sendo feito e por quê — cabeçalho do arquivo, cada função e cada bloco importante comentados, para o criador aprender lendo o código. Comentário claro e honesto, sem encher linguiça.
+- **Pastas bem organizadas:** código-fonte por módulo e documentação por tipo (etapas, conceito, entregas), raiz limpa e README espelhando as pastas. Nada de arquivo solto sem lugar.
+- **Visual idêntico ao conceito aprovado:** quando houver conceito visual aprovado, a implementação usa arte real e fonte suave, idêntica ao conceito — nada de desenho quadrado/feio por código. Mostrar captura real do resultado antes de publicar.
+
 - **README** de cada projeto: o que é, objetivo, como rodar, como contribuir, licença.
 - **Requisitos:** documento de elicitação (funcionais, não funcionais, regras de negócio, casos de uso).
 - **Arquitetura:** diagramas em **Mermaid** (versionados junto do código, renderizados pelo GitHub) — contexto, componentes, fluxo e sequência, no espírito do modelo C4.
@@ -200,6 +205,7 @@ flowchart LR
 7. Tag SemVer + release com notas.
 8. Se quebrar: rollback imediato e correção em nova branch.
 9. Registrar aprendizados e decisões (ADR/CHANGELOG).
+10. **Sincronizar com o repositório principal:** verificar se a mudança afeta regras, padrões, metodologia, template ou essência do P33V3S; o que valer para todos os projetos sobe para o repositório principal (mostrando antes e com aprovação), sem nada quebrado ou desatualizado.
 
 ## 10. Segurança
 
@@ -218,7 +224,10 @@ flowchart LR
 | Publicação | Só com CI verde e aprovação; rollback por revert/tag |
 | Arquitetura | Modular, SOLID, Clean/Hexagonal quando aplicável |
 | Testes | Pirâmide de testes, CI no GitHub Actions |
-| Documentação | README, requisitos, Mermaid/C4, ADRs |
+| Documentação | README, requisitos, Mermaid/C4, ADRs; código se documenta |
+| Release | Testável pelo criador: artefato + SHA256 + guia de teste |
+| Pastas | Código por módulo, documentação por tipo, raiz limpa |
+| Sincronização | Padrão novo sobe para o repositório principal |
 | Arquivos | Um arquivo vivo por documento; histórico no Git |
 
 ---

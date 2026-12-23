@@ -4,6 +4,12 @@ Todas as mudanças relevantes do repositório oficial do P33V3S são registradas
 
 ## [Não lançado]
 
+## [1.2.0] - 2026-12-23
+
+### Adicionado
+- Regra de sincronização com o repositório principal: verificar sempre se uma mudança em qualquer projeto afeta o repositório principal e mantê-lo atualizado, sem nada quebrado ou desatualizado (`AGENTS.md`, `METODOLOGIA.md`, `PADRAO-DE-ENGENHARIA.md`, `TEMPLATE-DE-PROJETO.md`).
+- Padrões aprendidos em projeto e promovidos para todos: o código se documenta (comentários didáticos no próprio fonte, em português), pastas bem organizadas (código por módulo, documentação por tipo, raiz limpa), projeto conceitual completo (imagem conceitual e diagramas de caso de uso), release testável (artefato para o criador testar + SHA256 + guia de teste) e visual idêntico ao conceito aprovado (arte real, fonte suave, nada de desenho quadrado/feio).
+
 ## [1.1.0] - 2026-12-22
 
 ### Adicionado

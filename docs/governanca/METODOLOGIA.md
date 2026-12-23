@@ -141,6 +141,8 @@ O projeto conceitual descreve **o quê** o sistema é, sem se prender a tecnolog
 - **Modelo de domínio / DER conceitual:** entidades, atributos e relacionamentos.
 - **Glossário:** cada termo importante definido uma única vez.
 - **Diagrama de contexto (C4 nível 1):** o sistema e quem interage com ele.
+- **Imagem conceitual:** uma imagem de como o sistema deve ficar — as telas e a experiência final — aprovada pelo criador antes da implementação. É a referência visual do projeto: a implementação deve ficar idêntica a ela, com arte real e fonte suave, nada de desenho quadrado/feio por código.
+- **Diagramas de caso de uso:** os fluxos principais de uso desenhados (ator, objetivo, caminho feliz, alternativas e exceções), além dos casos de uso escritos na etapa 3.
 
 ```mermaid
 flowchart TB
@@ -202,6 +204,8 @@ Conforme o [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md):
 - Branch curta a partir da `main` (`feat/`, `fix/`, `docs/`, `refactor/`, `chore/`);
 - Commits convencionais, pequenos e com o porquê;
 - Código modular, legível e testado;
+- **O código se documenta:** comentários didáticos no próprio código-fonte, em português, explicando o que está sendo feito e por quê, para o criador aprender lendo;
+- Pastas bem organizadas desde o início: código por módulo, documentação por tipo (etapas, conceito, entregas), raiz limpa;
 - Nada de commit direto na `main`.
 
 ## 12. Etapa 9 — Testes e revisão
@@ -215,6 +219,7 @@ Conforme o [Padrão de Engenharia](PADRAO-DE-ENGENHARIA.md):
 
 - Merge na `main` somente com **CI verde + aprovação do criador**.
 - **Versionamento semântico** (SemVer) com tag e release; `CHANGELOG.md` atualizado.
+- **Release testável:** toda release com artefato para o criador testar de verdade (por exemplo, ISO bootável compactada), SHA256 para conferir o download e guia de teste. Mostrar captura real do resultado antes de publicar.
 - Um arquivo vivo por documento/artefato — **sem duplicar arquivos por versão**; o histórico é do Git. (Exceção: artes e whitepapers já existentes no repositório oficial permanecem, pela regra de nunca substituir artes.)
 - Se quebrar: **rollback imediato** (revert do merge ou retorno à última tag boa) e correção em nova branch.
 
@@ -262,6 +267,7 @@ Aprender de verdade exige fechar o ciclo:
 6. Versionamento de verdade, sem arquivos duplicados de versão.
 7. Tudo documentado, com diagramas, em português claro e didático.
 8. O agente **segue esta metodologia** em todo projeto, sem exceção não registrada.
+9. **Sincronização com o repositório principal:** a cada mudança, verificar se ela afeta o repositório principal do P33V3S e mantê-lo atualizado, sem nada quebrado ou desatualizado. Padrão aprendido em projeto que vale para todos sobe para o principal, mostrando antes e com aprovação.
 
 ## 18. Referências de boas práticas
 

@@ -16,13 +16,13 @@
 - [ ] 1. Ideia e objetivo escritos, com objetivo de aprendizagem
 - [ ] 2. Pesquisa com evidências e fontes registradas
 - [ ] 3. Requisitos elicitados, com IDs e critérios de aceite
-- [ ] 4. Projeto conceitual (domínio, glossário, contexto)
+- [ ] 4. Projeto conceitual (domínio, glossário, contexto, imagem conceitual, casos de uso)
 - [ ] 5. Projeto lógico (módulos, dados, fluxos, ADRs)
 - [ ] 6. Projeto físico (tecnologias, pastas, infraestrutura, testes)
 - [ ] 7. Plano exato apresentado e aprovado pelo criador
 - [ ] 8. Implementação em branch curta, commits convencionais
 - [ ] 9. Testes e revisão, CI verde
-- [ ] 10. Merge na `main`, tag SemVer, release e changelog
+- [ ] 10. Merge na `main`, tag SemVer, release testável (artefato + SHA256 + guia) e changelog
 - [ ] 11. Documentação completa e conferida
 - [ ] 12. Retrospectiva: explicar de volta o que foi aprendido
 
@@ -60,6 +60,8 @@ Casos de uso principais: ator, objetivo, fluxo principal, alternativas e exceç�
 
 - Conceitos do domínio e como se relacionam (DER conceitual, quando houver dados).
 - Glossário: cada termo importante definido uma única vez.
+- **Imagem conceitual:** como o sistema deve ficar (telas e experiência final), aprovada pelo criador. A implementação deve ficar idêntica a ela: arte real, fonte suave, nada de desenho quadrado/feio por código.
+- **Diagramas de caso de uso:** fluxos principais desenhados (ator, objetivo, caminho feliz, alternativas, exceções).
 - Diagrama de contexto (C4 nível 1):
 
 ```mermaid
@@ -86,8 +88,9 @@ projeto/
 ├── README.md
 ├── CHANGELOG.md
 ├── docs/
-│   ├── requisitos.md
-│   ├── arquitetura.md
+│   ├── etapas/          (documentos das 12 etapas)
+│   ├── conceito/        (imagem conceitual e casos de uso)
+│   ├── entregas/        (documento, capturas e guia de cada entrega)
 │   └── adr/
 ├── src/
 │   ├── dominio/
@@ -115,6 +118,8 @@ projeto/
 - Branch curta a partir da `main`: `feat/`, `fix/`, `docs/`, `refactor/`, `chore/`.
 - Commits convencionais e pequenos: `feat(escopo): descrição`.
 - Código modular, legível e testado. Nada de commit direto na `main`.
+- **O código se documenta:** comentários didáticos no próprio código-fonte, em português, explicando o que está sendo feito e por quê.
+- Pastas bem organizadas: código por módulo, documentação por tipo, raiz limpa, README espelhando as pastas.
 
 ## 9. Testes e revisão
 
@@ -126,6 +131,8 @@ projeto/
 
 - Merge na `main` só com **CI verde + aprovação do criador**.
 - SemVer (`MAJOR.MINOR.PATCH`), tag, release e `CHANGELOG.md` atualizado.
+- **Release testável:** artefato para o criador testar (por exemplo, ISO bootável compactada) + SHA256 + guia de teste, em toda release. Mostrar captura real antes de publicar.
+- Verificar se a mudança afeta o repositório principal do P33V3S e sincronizar o que valer para todos os projetos.
 - Se quebrar: rollback imediato por revert ou retorno à última tag boa; correção em branch nova. Nunca reescrever histórico publicado.
 
 ## 11. Documentação
@@ -135,6 +142,7 @@ projeto/
 - [ ] `docs/arquitetura.md` — diagramas conceitual, lógico e físico
 - [ ] `docs/adr/` — decisões registradas
 - [ ] `CHANGELOG.md` — histórico de versões
+- [ ] Guia de teste — como baixar o artefato da release, conferir o SHA256 e testar
 
 ## 12. Retrospectiva e aprendizado de verdade
 
