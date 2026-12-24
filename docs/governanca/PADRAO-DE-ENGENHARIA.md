@@ -112,7 +112,7 @@ flowchart LR
 - Só publica na `main` quando estiver **tudo certo e verificado**.
 - Se algo quebrar após a publicação: **rollback imediato** — `git revert` do merge (preferido, preserva histórico) ou retorno à última tag boa — e correção em branch nova.
 - Nunca reescrever histórico publicado (`push --force` na `main` é proibido).
-- **Release testável:** toda release sai com um artefato que o criador consegue testar de verdade (por exemplo, ISO bootável compactada), com SHA256 para conferir o download e guia de teste passo a passo — além de tag, release e CHANGELOG. Release que o criador não consegue testar está incompleta.
+- **Release testável:** toda release sai com um artefato que o criador consegue testar de verdade (por exemplo, ISO bootável sem compactar, só como asset da release com tag), com SHA256 para conferir o download e guia de teste passo a passo — além de tag, release e CHANGELOG. Release que o criador não consegue testar está incompleta.
 
 ## 5. Arquitetura modular
 
@@ -184,6 +184,7 @@ flowchart LR
 ## 8. Documentação
 
 - **O código se documenta:** documentação didática no próprio código-fonte, em português, explicando o que está sendo feito e por quê — cabeçalho do arquivo, cada função e cada bloco importante comentados, para o criador aprender lendo o código. Comentário claro e honesto, sem encher linguiça.
+- **Documentação completa para leigo:** manual completo fora do código (visão geral, uso, compilação comando a comando, geração do artefato testável, arquitetura a fundo, guia do código-fonte, glossário, problemas comuns, limitações/escopo e requisitos funcionais, não funcionais e inversos) e README com todas as telas, acesso de teste, o que faz e o que não foi projetado para fazer, limitações e apontamentos para manual e código. Qualquer pessoa leiga deve conseguir compreender como o sistema funciona a fundo.
 - **Pastas bem organizadas:** código-fonte por módulo e documentação por tipo (etapas, conceito, entregas), raiz limpa e README espelhando as pastas. Nada de arquivo solto sem lugar.
 - **Visual idêntico ao conceito aprovado:** quando houver conceito visual aprovado, a implementação usa arte real e fonte suave, idêntica ao conceito — nada de desenho quadrado/feio por código. Mostrar captura real do resultado antes de publicar.
 

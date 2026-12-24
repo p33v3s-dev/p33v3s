@@ -119,6 +119,7 @@ projeto/
 - Commits convencionais e pequenos: `feat(escopo): descrição`.
 - Código modular, legível e testado. Nada de commit direto na `main`.
 - **O código se documenta:** comentários didáticos no próprio código-fonte, em português, explicando o que está sendo feito e por quê.
+- **Documentação completa para leigo:** manual em `docs/manual/`, galeria de telas em `docs/telas/`, README com telas, acesso de teste, limitações, requisitos (funcionais, não funcionais e inversos) e apontamentos para manual e código.
 - Pastas bem organizadas: código por módulo, documentação por tipo, raiz limpa, README espelhando as pastas.
 
 ## 9. Testes e revisão
@@ -131,7 +132,7 @@ projeto/
 
 - Merge na `main` só com **CI verde + aprovação do criador**.
 - SemVer (`MAJOR.MINOR.PATCH`), tag, release e `CHANGELOG.md` atualizado.
-- **Release testável:** artefato para o criador testar (por exemplo, ISO bootável compactada) + SHA256 + guia de teste, em toda release. Mostrar captura real antes de publicar.
+- **Release testável:** artefato para o criador testar (por exemplo, ISO bootável sem compactar, só como asset da release com tag) + SHA256 + guia de teste, em toda release. Mostrar captura real antes de publicar.
 - Verificar se a mudança afeta o repositório principal do P33V3S e sincronizar o que valer para todos os projetos.
 - Se quebrar: rollback imediato por revert ou retorno à última tag boa; correção em branch nova. Nunca reescrever histórico publicado.
 

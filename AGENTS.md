@@ -71,8 +71,9 @@ Regra permanente do criador (2026-12-23): verificar sempre se uma mudança em qu
 
 Padrões já aprendidos e que valem para todos os projetos:
 
-- **O código se documenta:** documentação didática no próprio código-fonte, em português, explicando o que está sendo feito e por quê, para o criador aprender lendo.
+- **O código se documenta:** documentação didática no próprio código-fonte, em português, explicando o que está sendo feito e por quê, para o criador aprender lendo — passo a passo, incluindo conjuntos de comandos que só fazem sentido juntos (intuito, ordem e o que quebra se faltar).
+- **Documentação completa para leigo:** todo projeto com manual completo fora do código (visão geral, como usar, como compilar, como gerar o artefato testável, arquitetura a fundo, guia do código-fonte, glossário, problemas comuns, limitações/escopo e requisitos funcionais, não funcionais e inversos) e README com todas as telas, acesso de teste (login/senha de demonstração quando houver), o que faz, o que não foi projetado para fazer, limitações e apontamentos para o manual e para a documentação do código.
 - **Pastas bem organizadas:** código-fonte por módulo e documentação por tipo (etapas, conceito, entregas), raiz limpa, README espelhando as pastas.
 - **Projeto conceitual completo:** imagem conceitual de como o sistema deve ficar e diagramas de caso de uso, além do contexto e glossário.
-- **Release testável:** toda release com artefato para o criador testar (por exemplo, ISO bootável compactada + SHA256 + guia de teste), além de tag, release e CHANGELOG.
+- **Release testável:** toda release com artefato para o criador testar (por exemplo, ISO bootável sem compactar, só como asset da release com tag, + SHA256 + guia de teste), além de tag, release e CHANGELOG.
 - **Visual idêntico ao conceito aprovado:** arte real e fonte suave, nada de desenho quadrado/feio por código; mostrar captura real antes de publicar.

@@ -4,6 +4,14 @@ Todas as mudanças relevantes do repositório oficial do P33V3S são registradas
 
 ## [Não lançado]
 
+## [1.3.0] - 2026-12-24
+
+### Adicionado
+- Padrão de documentação completa para leigo, aprendido no 4UOS: manual completo fora do código, README com todas as telas, acesso de teste, limitações, o que faz e o que não foi projetado para fazer, requisitos funcionais, não funcionais e inversos, e código comentado passo a passo incluindo conjuntos de comandos que só fazem sentido juntos.
+
+### Corrigido
+- Artefato testável: ISO bootável sem compactar, somente como asset da release com tag (nunca pasta de releases nem ISO dentro do repositório).
+
 ## [1.2.0] - 2026-12-23
 
 ### Adicionado
