@@ -4,6 +4,11 @@ Todas as mudanças relevantes do repositório oficial do P33V3S são registradas
 
 ## [Não lançado]
 
+## [1.3.1] - 2026-12-24
+
+### Adicionado
+- Mapa completo do projeto no padrão de documentação: cada pasta e cada arquivo documentados, README em cada pasta principal e conferência de cobertura total (aprendido no 4UOS).
+
 ## [1.3.0] - 2026-12-24
 
 ### Adicionado
